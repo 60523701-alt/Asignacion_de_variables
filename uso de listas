@@ -1,0 +1,70 @@
+my_list = [10, 1, 8, 3, 5] #se crea una lista con 5 elementos
+total = 0                  # se cresta una variable total que se inicializa en 0
+
+for i in range(len(my_list)): # se recorre la lista con un bucle for, usando la función len() para obtener la longitud de la lista
+                              #valores de i van desde 0 hasta 4, que son los índices de la lista
+    total += my_list[i]       # se suma cada elemento de la lista a la variable total
+                              # variable, el valor de i de la lista se usa como índice para acceder a cada elemento de la lista y sumarlo a total
+print(total)                 # se imprime el valor final de total, que es la suma de todos los elementos de la lista
+
+
+    
+my_list = [10, 1, 8, 3, 5]
+total = 0
+ 
+for i in my_list:
+    total += i
+ 
+print(total)
+
+# intercambio de variables
+variable1 = 10
+variable2 = 20
+
+auxiliar = variable1
+variable1 = variable2
+variable2 = auxiliar
+
+print("valores intercambiados por un auxiliar:", variable1, variable2 )
+
+my_list = [10, 1, 8, 3, 5]
+ 
+my_list[0], my_list[4] = my_list[4], my_list[0]
+my_list[1], my_list[3] = my_list[3], my_list[1]
+ 
+print(my_list)
+print("")
+
+my_list = [10, 1, 8, 3, 5]
+length = len(my_list)
+for i in range(length // 2):
+    my_list[i], my_list[length - i - 1] = my_list[length - i - 1], my_list[i]
+ 
+print(my_list)
+
+
+
+# Paso 1: Crear una lista vacía
+Beatles = []
+
+# Paso 2: Agregar los primeros integrantes
+Beatles.append("John Lennon")
+Beatles.append("Paul McCartney")
+Beatles.append("George Harrison")
+
+# Paso 3: Agregar integrantes mediante un bucle
+for integrante in ["Stu Sutcliffe", "Pete Best"]:
+    Beatles.append(integrante)
+
+# Mostrar la lista
+print("Lista inicial:", Beatles)
+
+# Paso 4: Eliminar a Stu Sutcliffe y Pete Best
+del Beatles[3]
+del Beatles[3]
+
+# Paso 5: Agregar a Ringo Starr al principio
+Beatles.insert(0, "Ringo Starr")
+
+# Mostrar la lista final
+print("Lista final:", Beatles)
