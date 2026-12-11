@@ -1,0 +1,68 @@
+# rebanada sin inicio
+my_list = [10, 8, 6, 4, 2]
+new_list = my_list[:3]     # creando una nueva lista con los elementos de la posición 0 a la 2
+                        # imprime la nueva lista, que contiene los elementos de la posición 0 a la 2, es decir, los elementos 10, 8 y 6
+print(new_list)
+
+ # rebanada sin fin
+my_list = [10, 8, 6, 4, 2]  
+new_list = my_list[3:]     # creando una nueva lista con los elementos de la posición 3 hasta el final de la lista
+                        # imprime la nueva lista, que contiene los elementos de la posición 3 hasta el final de la lista, es decir, los elementos 4 y 2
+print(new_list)
+
+# rebanada sin inicio ni fin
+my_list = [10, 8, 6, 4, 2]
+new_list = my_list[:]   # creando una nueva lista con todos los elementos de la lista original
+                        # imprime la nueva lista, que contiene todos los elementos de la lista original, es decir, los elementos 10, 8, 6, 4 y 2
+print(new_list)
+
+# Eliminando elementos de una lista con rebanadas
+my_list = [10, 8, 6, 4, 2]
+del my_list[1:3]        # eliminando los elementos de la posición 1 a la 2, es decir, los elementos 8 y 6
+                        # imprime la lista original, que ahora contiene los elementos 10, 4 y 2
+print(my_list)
+
+# Eliminando todos los elementos de una lista con rebanadas
+my_list = [10, 8, 6, 4, 2]
+del my_list[:]        # eliminando todos los elementos de la lista original
+                      # imprime la lista original, que ahora está vacía
+print(my_list)
+
+# Eliminando la lista completa
+my_list = [10, 8, 6, 4, 2]
+del my_list       # eliminando la lista original
+                # imprime la lista original, que ahora está vacía
+print(my_list)
+
+my_list = [0, 3, 12, 8, 2]
+
+# Verificando si un elemento está en la lista
+print(5 in my_list)   # imprime False, ya que el elemento 5 no está en la lista
+print(5 not in my_list)   # imprime True, ya que el elemento 5 no está en la lista
+print(12 in my_list)   # imprime True, ya que el elemento 12 está en la lista
+
+# Listas - algunos programas simples
+my_list = [17, 3, 11, 5, 1, 9, 7, 15, 13]
+supuesto_mayor = my_list[0]            # inicializando el elemento más grande encontrado hasta ahora con el primer elemento de la lista
+
+for i in range(1, len(my_list)): # iterando a través de la lista desde el segundo elemento hasta el último
+    if my_list[i] > supuesto_mayor:     # si el elemento actual es mayor que el elemento más grande encontrado hasta ahora
+        supuesto_mayor = my_list[i]     # actualizando el elemento más grande encontrado hasta ahora
+
+print(supuesto_mayor)
+
+#  Operaciones con listas: conceptos básicos
+
+my_list = [1, 2, 4, 4, 1, 4, 2, 6, 2, 9]
+
+new_list = [] # creando una nueva lista vacía
+
+for number in my_list:   # iterando a través de la lista original
+                         # agregando el elemento actual a la nueva lista si no está ya presente en ella
+    if number not in new_list: # si el elemento actual no está en la nueva lista
+                                
+        new_list.append(number) # agregando el elemento actual a la nueva lista
+                                # imprime la nueva lista, que contiene los elementos únicos de la lista original, es decir, los elementos 1, 2, 4, 6 y 9
+
+print("La lista con elementos únicos:")
+print(new_list)
